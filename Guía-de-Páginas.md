@@ -1,0 +1,1 @@
+A continuación se va a explicar la función de cada fichero del proyecto. Estas explicaciones se dividiran en función de su tipo:
