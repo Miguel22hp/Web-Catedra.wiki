@@ -4,4 +4,4 @@ Esta es la documentación de la página web de la Cátedra Innova-tsn UPM. A con
 ## Contenido
 - [Instalación](./Instalación)
 - [Uso](./Uso)
-- [Guía de Páginas](./Paginas)
+- [Guía de Páginas](./Guía de Páginas)
