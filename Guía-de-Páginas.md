@@ -3,20 +3,9 @@ En esta página se realiza una explicación de la funcionalidad de cada fichero,
 - [Ficheros CSS](./Ficheros%20CSS)
 - [Ficheros JavaScript](./Ficheros%20JavaScript)
 - [Ficheros JSON](./Ficheros%20JSON)
-4
-4
-4
-4
-4
-4
-4
-4
-4
-44
-4
-4
-4
-4
-44
+\hr
+\hr
+\hr
+\hr\hr\hr\hr\hr\hr\hr\hr\hr\hr\hr\hr
 
 ## Ficheros HTML
