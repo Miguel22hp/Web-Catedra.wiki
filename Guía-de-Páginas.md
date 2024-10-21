@@ -1,1 +1,2 @@
-A continuación se va a explicar la función de cada fichero del proyecto. Estas explicaciones se dividiran en función de su tipo:
+En esta página se realiza una explicación de la funcionalidad de cada fichero, una descripción, y como se relaciona con otros ficheros. Estas explicaciones se deviden en función del tipo de fichero, como veremos a continuación:
+- Ficheros HTML (
