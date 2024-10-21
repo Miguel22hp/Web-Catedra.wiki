@@ -6,8 +6,10 @@ En esta página se realiza una explicación de la funcionalidad de cada fichero,
 
 ## Ficheros HTML
 ### index.html
-- **Funcionalidad**: Esta es la página prinicpal de la web.
-- **Descripción**:
+- **Funcionalidad**: Esta es la página principal de la web. En ella puedes encontrar información sobre las organizaciones que conforman la cátedra, el propósito, los miembros del equipo, eventos que se van a realizar en los siguientes meses, noticias acerca de la cátedra o donde encontrarla. 
+- **Descripción**: Es un fichero html que contiene un *header*, un *footer*, y el resto del contenido se divide en *sections*. Estas sections son las siguientes:  
+    - La section **WhoWeAre** muestra el logo y nombre de la cátedrá, las empresas colaboradoras y el lema. Esta *section* la puedes encontrar en el código utilizando su identificador, `id=WhoWeAre`. Detrás del nombre y logo de la cátedra se reproduce un pequeño vídeo. Este vídeo lo encontrarás en la etiqueta vídeo referida como `id=VideoWhoWeAre`. El logo de la cátedra se encuentra dentro de una lista cuyo identificador es `id=LogoAdaptCated` Según te desplazas hacia abajo, aparece el texto sobre las empresas colaboradoras, el cual se encuentra dentro de una *section* referida como `id=IntroductionContainer`. Por último, el lema de la cátedra se encuentra dentro de un *div* cuyo id es `id=SloganContainer.
+    - La section **OurPurpose**, cuyo identificador en el código es `id=OurPurpose` explica el propósito de la cátedra, dividiéndolo en cuatro propósitos diferentes.El primero es **I+D+I para la Sociedad**, el segundo es**Fometo de Talento**, el tercero es **Mentoring**, y el cuarto **Aplicación en el Mundo Real**. Cada uno de estos propósitos es un punto en una lista no ordenada. Cada punto consiste en una etiqueta *figure* con un icono, el título del propósito dentro del *figcaption* y un div con una descripción del proposito, que se muestra si el ratón se coloca encima de la imagen. Esta descripción va dentro de un *div*.
 - **Contexto Global**:
 ### header.html
 - **Funcionalidad**:
