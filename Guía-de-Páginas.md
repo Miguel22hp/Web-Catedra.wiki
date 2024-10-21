@@ -6,7 +6,7 @@ En esta página se realiza una explicación de la funcionalidad de cada fichero,
 
 ## Ficheros HTML
 ### index.html
-- **Funcionalidad**:
+- **Funcionalidad**: Esta es la página prinicpal de la web.
 - **Descripción**:
 - **Contexto Global**:
 ### header.html
